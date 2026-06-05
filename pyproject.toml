@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "langchain-thalam"
+version = "0.1.0"
+description = "LangChain integration for thalam. — one OpenAI-compatible endpoint for every leading AI model."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "thalam.", email = "press@thalam.ai" },
+]
+keywords = ["langchain", "thalam", "llm", "openai-compatible", "ai-gateway", "deepseek", "qwen", "kimi", "glm"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "langchain-openai>=0.2.0",
+  "langchain-core>=0.3.0",
+  "pydantic>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://www.thalam.ai"
+Documentation = "https://www.thalam.ai/docs"
+Repository = "https://github.com/thalam-ai/langchain-thalam"
+Issues = "https://github.com/thalam-ai/langchain-thalam/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["langchain_thalam"]
